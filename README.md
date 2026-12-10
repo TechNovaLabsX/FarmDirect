@@ -1,5 +1,5 @@
 # FarmDirect
-[Open FarmDirect on Vercel](https://farmdirect-ivory-six.vercel.app/) | [Download the Word report](./docs/project-report.docx?raw=true)
+[Open FarmDirect on Vercel](https://farmdirect-ivory-six.vercel.app/) | [Download the Word report](./docs/FarmDirect.docx?raw=true)
 
 A browser-local produce market simulator. Create and edit listings, filter the catalogue, add stock to a sample basket, and record local sample orders. Nothing is sent to growers or buyers. There are no actual transactions, payment fields, deliveries, accounts, or external data.
 
